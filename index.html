@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Taquería El Trompo de Oro — Tacos al pastor en Tijuana</title>
+<meta name="description" content="Tacos al pastor, de asada, quesadillas y aguas frescas. Arma tu pedido y cópialo listo para enviar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="papel" aria-hidden="true"></div>
+
+<header class="hero">
+  <img class="bg" src="assets/taco-pastor.webp" alt="Trompo de carne al pastor dorándose junto al fuego en la taquería">
+  <div class="wrap hero-in">
+    <div class="topbar">
+      <div class="brand"><span class="mark" aria-hidden="true">🌮</span>
+        <span>EL TROMPO DE ORO<small>Taquería · Tijuana</small></span>
+      </div>
+      <nav class="topnav" aria-label="Secciones">
+        <a href="#menu">Menú</a><a href="#mas">Más antojos</a><a href="#visitanos">Visítanos</a>
+      </nav>
+    </div>
+    <h1>Tacos al pastor <span class="fire">recién bajados</span> del trompo</h1>
+    <p class="lead">Carne marinada en casa, tortilla calientita, cebolla, cilantro y piña. Con la salsa que aguantes: de la que no pica a la que te hace sudar.</p>
+    <div class="cta-row">
+      <a class="btn btn-red" href="#menu">Armar mi pedido</a>
+      <a class="btn btn-ghost" href="#visitanos">Horario y ubicación</a>
+    </div>
+    <div class="hero-meta">
+      <span>🕔 Lun a jue 5 pm – 12 am · vie y sáb hasta 2 am</span>
+      <span>🔥 Trompo desde que abrimos</span>
+      <span>💵 Efectivo y tarjeta</span>
+    </div>
+  </div>
+</header>
+
+<div class="promo">
+  <div class="wrap">
+    <div>
+      <strong>Martes de <em>2×1 en pastor</em></strong>
+      <p>De 5 a 9 pm, para comer aquí o para llevar. Sin límite de tacos.</p>
+    </div>
+    <span class="tag">¡Aprovecha!</span>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="menu">
+    <div class="sec-head">
+      <h2>Los favoritos</h2>
+      <p>Toca el <b>+</b> para agregar a tu pedido. Abajo se va sumando tu total, listo para copiar y enviar.</p>
+    </div>
+    <div class="grid" id="cards"></div>
+  </section>
+
+  <section id="mas">
+    <div class="sec-head">
+      <h2>Más antojos</h2>
+      <p>Para los que vienen con hambre de verdad.</p>
+    </div>
+    <div class="extras" id="extras"></div>
+  </section>
+
+  <section id="visitanos">
+    <div class="sec-head">
+      <h2>Visítanos</h2>
+      <p>El trompo se enciende al abrir y sigue girando hasta el cierre.</p>
+    </div>
+    <div class="info-grid">
+      <div class="info-card">
+        <h3>Horario</h3>
+        <ul class="hours">
+          <li><span>Lunes a jueves</span><span>5:00 pm – 12:00 am</span></li>
+          <li><span>Viernes y sábado</span><span>5:00 pm – 2:00 am</span></li>
+          <li><span>Domingo</span><span>4:00 pm – 11:00 pm</span></li>
+          <li><span class="open" id="open-now">● Revisando horario…</span><span>Tijuana, B.C.</span></li>
+        </ul>
+        <h3 style="margin-top:26px">Salsas de la casa</h3>
+        <p>Hechas cada tarde. Pide la tuya aparte si vienes con niños o si eres de los valientes.</p>
+        <div class="salsas">
+          <span>🟢 Verde suave</span><span>🔴 Roja de árbol</span><span>🥑 Guacamole</span><span>🧅 Cebolla asada</span><span>🍍 Piña extra</span>
+        </div>
+      </div>
+      <div class="photo-card">
+        <img src="assets/taquero.webp" alt="El taquero corta la carne del trompo directo sobre la tortilla" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="brandline">🌮 Taquería El Trompo de Oro</div>
+    <p>Página de ejemplo: el nombre, los precios y el horario son de muestra, para enseñar cómo se vería la página de una taquería real.</p>
+  </footer>
+</main>
+
+<div class="orderbar">
+  <div class="orderbar-in">
+    <div class="order-sum">
+      <div class="n" id="order-items">Tu pedido está vacío</div>
+      <div class="t">Total: <b id="order-total">$0</b> <span id="order-count"></span></div>
+    </div>
+    <button class="btn btn-wa" id="copy-order" disabled>Copiar mi pedido</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

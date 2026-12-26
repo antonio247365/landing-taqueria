@@ -1,0 +1,21 @@
+LANDING TAQUERÍA CON FOTOS — El Trompo de Oro
+================================================
+
+Este es el código EXACTO de la página con fotos que viste, separado en archivos para editar:
+
+- index.html  -> estructura y textos de la página
+- styles.css  -> colores, tamaños y diseño
+- script.js   -> menú, precios y armado del pedido
+- assets/     -> 5 fotos: taco-pastor.webp, taquero.webp, taco-asada.webp, quesadilla.jpg, agua-jamaica.webp
+
+CÓMO ABRIRLA
+1. Extrae el zip en una carpeta nueva.
+2. Deja index.html, styles.css, script.js y la carpeta assets/ juntos, sin mover las fotos.
+3. Abre index.html con doble clic en tu navegador. Para ver/editar el código, ábrelo en VS Code.
+
+NOTAS
+- Las fotos venían incrustadas en el archivo original; aquí van como archivos en assets/ para que el código se lea fácil. Son las mismas fotos.
+- La fuente Archivo se carga de Google Fonts: con internet se ve igual; sin internet el navegador usa una fuente parecida.
+- No cambies los nombres de las fotos sin cambiar también el nombre en index.html / script.js.
+
+Hover: al pasar el mouse, las tarjetas se levantan, la foto se acerca un poco y los botones + / - reaccionan. En celular no hace falta.
